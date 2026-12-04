@@ -19,6 +19,6 @@
 <h2><code>04 / ON MY RADAR</code></h2>
 <p>Software engineering &amp; full-stack development · Robotics, embedded systems &amp; IoT · Cloud computing &amp; DevOps · AI &amp; intelligent systems.</p>
 <h2><code>05 / ACTIVITY</code></h2>
-<p><img src="https://github-readme-activity-graph.vercel.app/graph?username=dhyey-doshi&bg_color=0b0b12&color=bdb4d4&line=a78bfa&point=b7c9eb&area=true&area_color=211a35&hide_border=true" alt="Dhyey Doshi's GitHub contribution activity" width="100%"></p>
+<p><a href="https://github.com/dhyey-doshi#year-list-container">View my contribution activity on GitHub</a></p>
 <hr>
 <p align="center"><code>OPEN TO LEARNING, COLLABORATING AND BUILDING INTERESTING THINGS.</code></p>
