@@ -1,129 +1,24 @@
- <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:111827,50:312e81,100:0891b2&text=DHYEY%20DOSHI&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=ENGINEERING%20%7C%20EXPERIMENTS%20%7C%20BUILDING&descSize=13&descAlignY=58&animation=fadeIn" width="100%" />
-
-### `> initializing developer profile...`
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;Exploring+Software+%26+Systems;Building+with+Code+and+Hardware;Curiosity+%E2%86%92+Experiments+%E2%86%92+Projects" alt="Typing SVG" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-dhyey--doshi-181717?style=flat-square&logo=github)](https://github.com/dhyey-doshi)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/doshidhyey/)
-
-</div>
-
----
-
-## `01 // WHOAMI`
-
-Hey! I'm **Dhyey**, a Computer Engineering student interested in building things that connect software, hardware and the real world.
-
-I enjoy exploring how systems work, experimenting with unfamiliar technologies and turning ideas into functional projects.
-
-I'm particularly interested in:
-
-- Software Engineering & Full-Stack Development
-- Robotics, Embedded Systems & IoT
-- Cloud Computing & DevOps
-- Artificial Intelligence & Intelligent Systems
-
-I believe the best way to understand technology is to build with it, break it, debug it and build it better.
-
----
-
-## `02 // CURRENT OPERATIONS`
-
-| Domain | Focus |
-|:---|:---|
-| `SOFTWARE` | Programming fundamentals, web development and applications |
-| `HARDWARE` | Microcontrollers, sensors, robotics and automation |
-| `CLOUD` | AWS, infrastructure and deployment |
-| `EXPLORATION` | AI, system design and new technologies |
-
----
-
-## `03 // SELECTED PROJECTS`
-
-### ◈ Command Center
-A local-first personal command centre and developer dashboard.
-
-**Focus:** Electron · JavaScript · HTML · Desktop Applications
-
-[Explore Repository →](https://github.com/dhyey-doshi/command-center)
-
-### ◈ Smart Shelf IoT
-An automated inventory shelf using object detection, motorized repositioning and real-time monitoring.
-
-**Focus:** ESP8266 · Arduino · Sensors · Embedded Systems · IoT
-
-[Explore Repository →](https://github.com/dhyey-doshi/Smart-Shelf-IoT)
-
-### ◈ Media Download Extension
-A browser extension project exploring media downloading workflows.
-
-**Focus:** JavaScript · Browser Development
-
-[Explore Repository →](https://github.com/dhyey-doshi/media_download_extension)
-
-### ◈ Python LJ
-A collection of Python programs and coursework exercises.
-
-**Focus:** Python · Programming Fundamentals
-
-[Explore Repository →](https://github.com/dhyey-doshi/python_ljiet)
-
----
-
-## `04 // TECHNOLOGY STACK`
-
-<div align="center">
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css,cpp" />
-
-**TOOLS & PLATFORMS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,nodejs,linux" />
-
-**CURRENTLY EXPLORING**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,react,express,mongodb" />
-
-</div>
-
----
-
-## `05 // GITHUB TELEMETRY`
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=dhyey-doshi&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA" height="165" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhyey-doshi&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" height="165" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dhyey-doshi&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=22D3EE&line=8B5CF6&point=FFFFFF" width="100%" />
-
-</div>
-
----
-
-## `06 // BEYOND THE TERMINAL`
-
-When I'm not writing code, you'll probably find me:
-
-- Exploring new technologies and ideas.
-- Reading and learning about how things work.
-- Experimenting with electronics and hardware.
-- Playing around with creative side projects.
-
----
-
-<div align="center">
-
-### `> KEEP BUILDING. KEEP EXPLORING.`
-
-**Open to learning, collaborating and building interesting things.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0891b2,100:312e81" width="100%" />
-
-</div>
+<p><img src="assets/profile-banner.svg" alt="Dhyey Doshi — Computer Engineering student. Software, hardware, and experiments." width="100%"></p>
+<p><a href="https://www.linkedin.com/in/doshidhyey/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-a78bfa?style=for-the-badge&labelColor=171321" alt="Connect on LinkedIn"></a> <a href="https://github.com/dhyey-doshi?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-EXPLORE_REPOS-b7c9eb?style=for-the-badge&labelColor=171321" alt="Explore my GitHub repositories"></a></p>
+<h2><code>01 / ABOUT</code></h2>
+<p>Hey! I'm <strong>Dhyey</strong>, a Computer Engineering student interested in building things that connect software, hardware and the real world.</p>
+<p>I enjoy exploring how systems work, experimenting with unfamiliar technologies and turning ideas into functional projects.</p>
+<blockquote><p>I believe the best way to understand technology is to build with it, break it, debug it and build it better.</p></blockquote>
+<h2><code>02 / SELECTED WORK</code></h2>
+<table>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/dhyey-doshi/command-center">Command Center</a></h3><p>A local-first personal command centre and developer dashboard.</p><p><code>Electron</code> <code>JavaScript</code> <code>HTML</code></p></td><td width="50%" valign="top"><h3><a href="https://github.com/dhyey-doshi/Smart-Shelf-IoT">Smart Shelf IoT</a></h3><p>An automated inventory shelf using object detection, motorized repositioning and real-time monitoring.</p><p><code>ESP8266</code> <code>Arduino</code> <code>IoT</code></p></td></tr>
+<tr><td width="50%" valign="top"><h3><a href="https://github.com/dhyey-doshi/media_download_extension">Media Download Extension</a></h3><p>A browser extension project exploring media downloading workflows.</p><p><code>JavaScript</code> <code>Browser Development</code></p></td><td width="50%" valign="top"><h3><a href="https://github.com/dhyey-doshi/python_ljiet">Python LJ</a></h3><p>A collection of Python programs and coursework exercises.</p><p><code>Python</code> <code>Programming Fundamentals</code></p></td></tr>
+</table>
+<h2><code>03 / TOOLKIT</code></h2>
+<p><strong>Languages</strong></p>
+<p><img src="https://skillicons.dev/icons?i=java,python,js,html,css,cpp&theme=dark" alt="Java, Python, JavaScript, HTML, CSS, C++"></p>
+<p><strong>Tools &amp; platforms</strong></p>
+<p><img src="https://skillicons.dev/icons?i=git,github,vscode,arduino,nodejs,linux&theme=dark" alt="Git, GitHub, VS Code, Arduino, Node.js, Linux"></p>
+<p><strong>Currently exploring</strong></p>
+<p><img src="https://skillicons.dev/icons?i=aws,docker,react,express,mongodb&theme=dark" alt="Currently exploring AWS, Docker, React, Express, MongoDB"></p>
+<h2><code>04 / ON MY RADAR</code></h2>
+<p>Software engineering &amp; full-stack development · Robotics, embedded systems &amp; IoT · Cloud computing &amp; DevOps · AI &amp; intelligent systems.</p>
+<h2><code>05 / ACTIVITY</code></h2>
+<p><img src="https://github-readme-activity-graph.vercel.app/graph?username=dhyey-doshi&bg_color=0b0b12&color=bdb4d4&line=a78bfa&point=b7c9eb&area=true&area_color=211a35&hide_border=true" alt="Dhyey Doshi's GitHub contribution activity" width="100%"></p>
+<hr>
+<p align="center"><code>OPEN TO LEARNING, COLLABORATING AND BUILDING INTERESTING THINGS.</code></p>
